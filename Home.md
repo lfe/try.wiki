@@ -1,6 +1,6 @@
-= try.lfe.io =
+# try.lfe.io
 
-== Planning ==
+## Planning
 
  * [[First pass at execution flow]|ExecFlowV1]]
- * [Components]
+ * [[Components]]
