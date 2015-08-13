@@ -1,4 +1,5 @@
 Anticipated components:
+
  * LFE shell HTTP REST API
    - very simple API
    - GET status :id
