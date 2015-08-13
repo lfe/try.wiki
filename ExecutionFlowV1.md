@@ -1,5 +1,3 @@
-### Execution Flow
-
 Here's a quick pass at a possible execution flow:
 
  * User goes to try.lfe.io
